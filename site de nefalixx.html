@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nefalixx • Streameuse Franco-Espagnole | Twitch Star</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #0f0f1a; color: white; }
+        .neon-pink { color: #ff00aa; text-shadow: 0 0 15px #ff00aa; }
+        .neon-blue { color: #00f0ff; text-shadow: 0 0 15px #00f0ff; }
+        .neon-purple { color: #a500ff; text-shadow: 0 0 15px #a500ff; }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(255,0,170,0.15), rgba(0,240,255,0.15), rgba(165,0,255,0.15)),
+                        url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80') center/cover;
+        }
+        .glow-card { transition: all 0.4s; }
+        .glow-card:hover { transform: translateY(-12px); box-shadow: 0 0 40px rgba(255,0,170,0.4); }
+        .popcorn { position: absolute; opacity: 0.15; pointer-events: none; }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-[#0a0015] to-[#000814]">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 bg-black/70 backdrop-blur-xl z-50 border-b border-purple-900/50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="text-4xl neon-pink font-bold tracking-widest">NeFaLiXx</div>
+                <span class="text-sm uppercase tracking-widest neon-blue">FR × ES</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-10 text-lg">
+                <a href="#home" class="hover:neon-pink transition">Accueil</a>
+                <a href="#streams" class="hover:neon-pink transition">Streams</a>
+                <a href="#social" class="hover:neon-pink transition">Réseaux</a>
+                <a href="#contact" class="hover:neon-pink transition">Contact</a>
+            </div>
+
+            <a href="https://www.twitch.tv/nefalixx" target="_blank"
+               class="bg-gradient-to-r from-pink-600 to-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition shadow-[0_0_30px_rgba(255,0,170,0.5)]">
+                <i class="fa-brands fa-twitch mr-2"></i> Live maintenant ?
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO – STAR VIBE -->
+    <header id="home" class="hero-bg h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=500" class="popcorn top-10 left-10 w-32 rotate-12" alt="popcorn">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=500" class="popcorn bottom-20 right-20 w-40 -rotate-12" alt="popcorn">
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+            <div class="inline-block bg-black/40 backdrop-blur-xl px-8 py-3 rounded-full mb-8 border border-pink-500/50">
+                <span class="text-pink-300 uppercase tracking-widest font-bold">La streameuse la plus folle de Twitch</span>
+            </div>
+
+            <h1 class="text-7xl md:text-9xl font-black leading-none mb-6 tracking-tighter">
+                <span class="neon-pink">NeFaLiXx</span><br>
+                <span class="text-5xl md:text-7xl neon-blue">FRANCO-ESPAGNOLE</span>
+            </h1>
+
+            <p class="text-2xl md:text-4xl max-w-3xl mx-auto mt-8 mb-12 font-light">
+                Fortnite • Valorant • Chaos & bonne humeur<br>
+                Pop-corn licorne, clutches de ouf et vibes safe place ✨
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="https://www.twitch.tv/nefalixx" target="_blank"
+                   class="bg-gradient-to-r from-pink-600 via-purple-600 to-blue-600 text-white px-12 py-6 rounded-full text-2xl font-bold hover:scale-110 transition shadow-2xl shadow-pink-500/50 flex items-center gap-4">
+                    <i class="fa-brands fa-twitch text-3xl"></i> Rejoindre le live
+                </a>
+                <a href="#social" 
+                   class="border-2 border-pink-500 text-pink-300 px-12 py-6 rounded-full text-2xl font-bold hover:bg-pink-900/30 transition">
+                    Mes réseaux sociaux
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center text-pink-300/70">
+            <span class="text-sm tracking-widest mb-3">SCROLL POUR DÉCOUVRIR LA FOLIE</span>
+            <i class="fa-solid fa-chevron-down text-3xl animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- STREAMS / JEUX -->
+    <section id="streams" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-6xl font-black neon-purple mb-4">Mes univers</h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Fortnite rush unreal, Valorant clutches, moments WTF et popcorn licorne en pagaille 🍿🦄
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Card 1 Fortnite -->
+                <div class="glow-card bg-gradient-to-br from-purple-900/40 to-pink-900/40 rounded-3xl overflow-hidden border border-purple-500/30 backdrop-blur-xl">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1560253023-3ec67ab6a8ac?auto=format&fit=crop&q=80')"></div>
+                    <div class="p-10">
+                        <h3 class="text-4xl font-bold neon-blue mb-4">FORTNITE</h3>
+                        <p class="text-gray-300 text-lg mb-6">
+                            Rush Unreal, builds de ouf, vibes girly et skins roses qui claquent 💖<br>
+                            On fait péter le top 1 ensemble !
+                        </p>
+                        <a href="https://www.twitch.tv/nefalixx" target="_blank" class="text-pink-400 font-bold hover:underline">Voir les derniers VOD →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 Valorant -->
+                <div class="glow-card bg-gradient-to-br from-blue-900/40 to-purple-900/40 rounded-3xl overflow-hidden border border-blue-500/30 backdrop-blur-xl">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1551103782-8b7b3a142d06?auto=format&fit=crop&q=80')"></div>
+                    <div class="p-10">
+                        <h3 class="text-4xl font-bold neon-pink mb-4">VALORANT</h3>
+                        <p class="text-gray-300 text-lg mb-6">
+                            Clutch 1v5, smokes de génie, trashtalk safe & fun<br>
+                            Rank ? On s'en fout… on s'amuse ! 🔥
+                        </p>
+                        <a href="https://www.twitch.tv/nefalixx" target="_blank" class="text-pink-400 font-bold hover:underline">Replays clutches →</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 Vibe Popcorn Licorne -->
+                <div class="glow-card bg-gradient-to-br from-pink-900/40 to-purple-900/40 rounded-3xl overflow-hidden border border-pink-500/30 backdrop-blur-xl relative">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80')"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-8xl opacity-40">🦄🍿</div>
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-4xl font-bold neon-purple mb-4">VIBES LICORNE</h3>
+                        <p class="text-gray-300 text-lg mb-6">
+                            Pop-corn arc-en-ciel, bonne humeur obligatoire,<br>
+                            safe place pour rire et se défouler ensemble ✨
+                        </p>
+                        <a href="#social" class="text-pink-400 font-bold hover:underline">Rejoins la team →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section id="social" class="py-24 bg-black/40">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="text-6xl font-black neon-pink mb-12">Retrouve-moi partout</h2>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <a href="https://www.twitch.tv/nefalixx" target="_blank" class="glow-card bg-gradient-to-br from-purple-800/50 to-pink-800/50 p-10 rounded-3xl border border-pink-500/30 hover:scale-105 transition">
+                    <i class="fa-brands fa-twitch text-7xl neon-pink mb-6"></i>
+                    <h3 class="text-3xl font-bold">Twitch</h3>
+                    <p class="text-pink-300 mt-2">@nefalixx</p>
+                </a>
+
+                <a href="https://www.tiktok.com/@nefalixx" target="_blank" class="glow-card bg-gradient-to-br from-pink-800/50 to-purple-800/50 p-10 rounded-3xl border border-purple-500/30 hover:scale-105 transition">
+                    <i class="fa-brands fa-tiktok text-7xl neon-purple mb-6"></i>
+                    <h3 class="text-3xl font-bold">TikTok</h3>
+                    <p class="text-purple-300 mt-2">@nefalixx</p>
+                </a>
+
+                <a href="#" target="_blank" class="glow-card bg-gradient-to-br from-blue-800/50 to-purple-800/50 p-10 rounded-3xl border border-blue-500/30 hover:scale-105 transition">
+                    <i class="fa-brands fa-instagram text-7xl neon-blue mb-6"></i>
+                    <h3 class="text-3xl font-bold">Instagram</h3>
+                    <p class="text-blue-300 mt-2">@nefalixx</p>
+                </a>
+
+                <a href="#" target="_blank" class="glow-card bg-gradient-to-br from-pink-800/50 to-blue-800/50 p-10 rounded-3xl border border-pink-500/30 hover:scale-105 transition">
+                    <i class="fa-brands fa-x-twitter text-7xl neon-pink mb-6"></i>
+                    <h3 class="text-3xl font-bold">X / Twitter</h3>
+                    <p class="text-pink-300 mt-2">@nefalixx</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-16 border-t border-purple-900/50">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-5xl neon-purple mb-6">NeFaLiXx</div>
+            <p class="text-gray-400 mb-8">La streameuse qui met du popcorn licorne dans tes soirées gaming 🦄🍿</p>
+            
+            <div class="flex justify-center gap-10 text-3xl mb-10">
+                <a href="https://www.twitch.tv/nefalixx"><i class="fa-brands fa-twitch hover:neon-pink transition"></i></a>
+                <a href="https://www.tiktok.com/@nefalixx"><i class="fa-brands fa-tiktok hover:neon-purple transition"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram hover:neon-blue transition"></i></a>
+            </div>
+
+            <p class="text-gray-600 text-sm">© 2026 Nefalixx – Site créé avec amour par Grok • Made for a star ✨</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
